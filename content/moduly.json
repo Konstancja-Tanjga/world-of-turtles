@@ -1,0 +1,254 @@
+{
+  "sciezki": [
+    {
+      "id": "A",
+      "nazwa": "Jak zbudowany jest żółw i jak żyje",
+      "opis": "Od pochodzenia pancerza po jajo w piasku."
+    },
+    {
+      "id": "B",
+      "nazwa": "Żółwie świata",
+      "opis": "Lądowe, błotne, słodkowodne i morskie."
+    },
+    {
+      "id": "C",
+      "nazwa": "Opieka i ochrona",
+      "opis": "Żółw lamparci w domu, choroby i to, ile żółwi zostało na wolności."
+    }
+  ],
+  "moduly": [
+    {
+      "id": "A1",
+      "sciezka": "A",
+      "slug": "kim-sa-zolwie",
+      "tytul": "Kim są żółwie",
+      "krotko": "359 gatunków, trzy środowiska i jeden plan budowy.",
+      "model": "ksztalty",
+      "lekcje": [
+        {
+          "slug": "01-lad-woda-morze",
+          "tytul": "Ląd, słodka woda, morze"
+        },
+        {
+          "slug": "02-dwie-szyje",
+          "tytul": "Dwie szyje, dwa rody"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "sciezka": "A",
+      "slug": "historia",
+      "tytul": "Historia",
+      "krotko": "Od żółwia bez karapaksu do żółwia w kosmosie.",
+      "lekcje": [
+        {
+          "slug": "01-skad-sie-wzial-pancerz",
+          "tytul": "Skąd się wziął pancerz"
+        },
+        {
+          "slug": "02-olbrzymy-i-slawy",
+          "tytul": "Olbrzymy i sławy"
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "sciezka": "A",
+      "slug": "skorupa-i-szkielet",
+      "tytul": "Skorupa i szkielet",
+      "krotko": "Modele 3D: tarczki, płyty i kości.",
+      "model": "skorupa",
+      "lekcje": [
+        {
+          "slug": "01-pancerz",
+          "tytul": "Pancerz: dwie warstwy"
+        },
+        {
+          "slug": "02-szkielet",
+          "tytul": "Szkielet"
+        },
+        {
+          "slug": "03-sprawdzian",
+          "tytul": "Sprawdzian 3D"
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "sciezka": "A",
+      "slug": "wnetrze-i-zmysly",
+      "tytul": "Wnętrze i zmysły",
+      "krotko": "Oddech bez ruchu żeber i wzrok na cztery barwy.",
+      "model": "wnetrze",
+      "lekcje": [
+        {
+          "slug": "01-narzady",
+          "tytul": "Narządy i oddech"
+        },
+        {
+          "slug": "02-zmysly",
+          "tytul": "Zmysły"
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "sciezka": "A",
+      "slug": "zachowanie",
+      "tytul": "Zachowanie i terytorium",
+      "krotko": "Taranowanie, wędrówki i rozmowy pod wodą.",
+      "lekcje": [
+        {
+          "slug": "01-terytorium",
+          "tytul": "Terytorium i walki"
+        },
+        {
+          "slug": "02-dzien-i-rok",
+          "tytul": "Dzień i rok żółwia"
+        }
+      ]
+    },
+    {
+      "id": "A6",
+      "sciezka": "A",
+      "slug": "od-jaja-do-doroslego",
+      "tytul": "Od jaja do dorosłego",
+      "krotko": "Temperatura gniazda decyduje o płci.",
+      "lekcje": [
+        {
+          "slug": "01-gniazdo",
+          "tytul": "Gniazdo i jajo"
+        },
+        {
+          "slug": "02-dorastanie",
+          "tytul": "Dorastanie i długie życie"
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "sciezka": "B",
+      "slug": "ladowe",
+      "tytul": "Żółwie lądowe",
+      "krotko": "Od stepowego po olbrzymy z wysp.",
+      "lekcje": [
+        {
+          "slug": "01-zycie-na-ladzie",
+          "tytul": "Życie na lądzie"
+        },
+        {
+          "slug": "02-olbrzymy-z-wysp",
+          "tytul": "Olbrzymy z wysp"
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "sciezka": "B",
+      "slug": "zolw-blotny",
+      "tytul": "Żółw błotny",
+      "krotko": "Jedyny rodzimy gatunek w Polsce.",
+      "lekcje": [
+        {
+          "slug": "01-jedyny-w-polsce",
+          "tytul": "Jedyny w Polsce"
+        },
+        {
+          "slug": "02-jak-mu-pomoc",
+          "tytul": "Jak mu pomóc"
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "sciezka": "B",
+      "slug": "slodkowodne",
+      "tytul": "Słodkowodne świata",
+      "krotko": "Przynęta na języku i pół roku bez tlenu.",
+      "lekcje": [
+        {
+          "slug": "01-mistrzowie-wody",
+          "tytul": "Mistrzowie słodkiej wody"
+        },
+        {
+          "slug": "02-goscie-z-ameryki",
+          "tytul": "Goście z Ameryki"
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "sciezka": "B",
+      "slug": "morskie",
+      "tytul": "Żółwie morskie",
+      "krotko": "Siedem gatunków i jeden na plaży koło Barbate.",
+      "model": "ksztalty",
+      "lekcje": [
+        {
+          "slug": "01-siedem-gatunkow",
+          "tytul": "Siedem gatunków"
+        },
+        {
+          "slug": "02-skorzasty-z-barbate",
+          "tytul": "Skórzasty z Barbate"
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "sciezka": "C",
+      "slug": "lamparci-w-domu",
+      "tytul": "Żółw lamparci w domu",
+      "krotko": "Teksas: ciepło, trawa, waga i papiery.",
+      "lekcje": [
+        {
+          "slug": "01-dom",
+          "tytul": "Dom dla sawannowca"
+        },
+        {
+          "slug": "02-jedzenie",
+          "tytul": "Jedzenie"
+        },
+        {
+          "slug": "03-waga-i-papiery",
+          "tytul": "Kąpiel, waga i papiery"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "sciezka": "C",
+      "slug": "choroby",
+      "tytul": "Choroby",
+      "krotko": "Co widać wcześnie i kiedy jechać do lekarza.",
+      "lekcje": [
+        {
+          "slug": "01-pierwsze-znaki",
+          "tytul": "Pierwsze znaki"
+        },
+        {
+          "slug": "02-najczestsze",
+          "tytul": "Najczęstsze choroby"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "sciezka": "C",
+      "slug": "ochrona",
+      "tytul": "Ochrona i liczebność",
+      "krotko": "Ile ich zostało i co naprawdę działa.",
+      "lekcje": [
+        {
+          "slug": "01-ile-ich-zostalo",
+          "tytul": "Ile ich zostało"
+        },
+        {
+          "slug": "02-co-dziala",
+          "tytul": "Co działa"
+        }
+      ]
+    }
+  ]
+}

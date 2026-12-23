@@ -1,0 +1,259 @@
+{
+ "sceny": {
+  "skorupa": {
+   "tytul": "Pancerz: rogowe tarczki i kostne płyty",
+   "podpis": "Obracaj palcem lub myszą. Szwy tarczek i szwy płyt celowo się mijają, co wzmacnia pancerz. Model poglądowy, zbudowany na proporcjach żółwia lamparciego."
+  },
+  "szkielet": {
+   "tytul": "Szkielet żółwia",
+   "podpis": "Suwak chowa głowę, a szyja składa się w literę S. Model uproszczony: liczba drobnych kości nadgarstka i palców jest umowna."
+  },
+  "wnetrze": {
+   "tytul": "Co jest w środku",
+   "podpis": "Przesuń przekrój, żeby zajrzeć głębiej. Położenie narządów jest schematyczne."
+  },
+  "ksztalty": {
+   "tytul": "Trzy sposoby życia",
+   "podpis": "Przełączaj widoki i porównaj wysokość pancerza oraz kończyny."
+  },
+  "sprawdzian": {
+   "tytul": "Sprawdzian z budowy",
+   "podpis": "Dziesięć losowych części. Rozwiązuj tyle razy, ile chcesz."
+  }
+ },
+ "czesci": {
+  "kregowe": {
+   "nazwa": "Tarczki kręgowe",
+   "lac": "scuta vertebralia",
+   "opis": "Pięć tarcz biegnących środkiem grzbietu. Leżą nad kręgosłupem zrośniętym z pancerzem."
+  },
+  "zebrowe": {
+   "nazwa": "Tarczki żebrowe",
+   "lac": "scuta costalia",
+   "opis": "Cztery pary największych tarcz po bokach. Pod nimi są kostne płyty wyrosłe z żeber."
+  },
+  "brzezne": {
+   "nazwa": "Tarczki brzeżne",
+   "lac": "scuta marginalia",
+   "opis": "Dwanaście par wzdłuż krawędzi. U samców i starych zwierząt bywają odgięte jak okap."
+  },
+  "gardlowe": {
+   "nazwa": "Tarczki gardłowe",
+   "lac": "scuta gularia",
+   "opis": "Para pod szyją. U samców wielu lądowych gatunków wystają do przodu i służą do taranowania rywali."
+  },
+  "ramienne": {
+   "nazwa": "Tarczki ramienne",
+   "lac": "scuta humeralia",
+   "opis": "Druga para od przodu, pod przednimi nogami."
+  },
+  "piersiowe": {
+   "nazwa": "Tarczki piersiowe",
+   "lac": "scuta pectoralia",
+   "opis": "Para za ramiennymi. U żółwia lamparciego jest wąska."
+  },
+  "brzuszne": {
+   "nazwa": "Tarczki brzuszne",
+   "lac": "scuta abdominalia",
+   "opis": "Największa para na plastronie, łączy się z mostem."
+  },
+  "udowe": {
+   "nazwa": "Tarczki udowe",
+   "lac": "scuta femoralia",
+   "opis": "Para przed tylnymi nogami. U samców okolica za nimi bywa wklęsła, co pomaga przy kopulacji."
+  },
+  "odbytowe": {
+   "nazwa": "Tarczki odbytowe",
+   "lac": "scuta analia",
+   "opis": "Ostatnia para, wcięta przy ogonie. Kształt wcięcia pomaga odróżnić samca od samicy."
+  },
+  "most": {
+   "nazwa": "Most",
+   "lac": "pons",
+   "opis": "Połączenie karapaksu z plastronem między przednią a tylną nogą. To on robi z pancerza zamkniętą skrzynkę."
+  },
+  "plyta-karkowa": {
+   "nazwa": "Płyta karkowa",
+   "lac": "os nuchale",
+   "opis": "Pojedyncza płyta nad szyją, pierwsza w środkowym rzędzie."
+  },
+  "plyty-nerwowe": {
+   "nazwa": "Płyty nerwowe",
+   "lac": "ossa neuralia",
+   "opis": "Rząd około ośmiu płyt nad kręgosłupem, zrośnięty z wyrostkami kręgów."
+  },
+  "plyty-zebrowe": {
+   "nazwa": "Płyty żebrowe",
+   "lac": "ossa pleuralia",
+   "opis": "Osiem par. Każda powstaje z żebra, które w zarodku rośnie na boki i obrasta kością."
+  },
+  "plyty-brzezne": {
+   "nazwa": "Płyty brzeżne",
+   "lac": "ossa peripheralia",
+   "opis": "Kostna rama pancerza, zwykle jedenaście par."
+  },
+  "plyta-ogonowa": {
+   "nazwa": "Płyta ogonowa",
+   "lac": "os pygale",
+   "opis": "Zamyka pancerz z tyłu, nad ogonem."
+  },
+  "plastron-kostny": {
+   "nazwa": "Kości plastronu",
+   "lac": "plastron",
+   "opis": "Dziewięć kości. Przednie odpowiadają obojczykom i mostkowej części obręczy innych gadów."
+  },
+  "czaszka": {
+   "nazwa": "Czaszka",
+   "lac": "cranium",
+   "opis": "Lita, bez okien skroniowych widocznych u innych gadów. Mięśnie szczęk mieszczą się w wycięciu z tyłu."
+  },
+  "dziob": {
+   "nazwa": "Dziób",
+   "lac": "rhamphotheca",
+   "opis": "Rogowa pochewka na szczękach. Żółwie nie mają zębów, a dziób rośnie przez całe życie."
+  },
+  "kregi-szyjne": {
+   "nazwa": "Kręgi szyjne",
+   "lac": "vertebrae cervicales",
+   "opis": "Osiem kręgów. U żółwi skrytoszyjnych składają się w pionową literę S. Przesuń suwak „Schowaj głowę”."
+  },
+  "kregi-grzbietowe": {
+   "nazwa": "Kręgi grzbietowe",
+   "lac": "vertebrae dorsales",
+   "opis": "Dziesięć kręgów zrośniętych z pancerzem. Żółw nie może z niego wyjść, bo pancerz jest jego kręgosłupem."
+  },
+  "zebra": {
+   "nazwa": "Żebra",
+   "lac": "costae",
+   "opis": "Wrośnięte w płyty żebrowe. Klatka piersiowa nie może się poszerzać, więc oddychanie działa inaczej niż u nas."
+  },
+  "lopatka": {
+   "nazwa": "Łopatka",
+   "lac": "scapula",
+   "opis": "Leży wewnątrz klatki żebrowej. To rzadkość: u ptaków, ssaków i jaszczurek łopatka jest na zewnątrz żeber."
+  },
+  "kosc-krucza": {
+   "nazwa": "Kość krucza",
+   "lac": "os coracoideum",
+   "opis": "Płaska kość idąca do tyłu od barku. Zaczepia się na niej mięsień, który ciągnie nogę w tył."
+  },
+  "kosc-ramienna": {
+   "nazwa": "Kość ramienna",
+   "lac": "humerus",
+   "opis": "Mocno wygięta. Dzięki temu noga wychodzi spod krawędzi pancerza i podnosi ciężar ciała."
+  },
+  "przedramie": {
+   "nazwa": "Przedramię",
+   "lac": "radius et ulna",
+   "opis": "Kość promieniowa i łokciowa. U żółwi morskich krótkie, bo wiosło tworzy głównie dłoń."
+  },
+  "reka": {
+   "nazwa": "Ręka",
+   "lac": "manus",
+   "opis": "Krótka i słupowata u żółwi lądowych, z błoną u błotnych, wydłużona w wiosło u morskich."
+  },
+  "miednica": {
+   "nazwa": "Miednica",
+   "lac": "pelvis",
+   "opis": "Też leży wewnątrz pancerza. U żółwi bokoszyjnych jest z nim zrośnięta, u lamparciego nie."
+  },
+  "kosc-udowa": {
+   "nazwa": "Kość udowa",
+   "lac": "femur",
+   "opis": "Krótka i gruba. Dźwiga tylną, cięższą część ciała."
+  },
+  "podudzie": {
+   "nazwa": "Podudzie",
+   "lac": "tibia et fibula",
+   "opis": "Kość piszczelowa i strzałkowa, ustawione prawie pionowo."
+  },
+  "stopa": {
+   "nazwa": "Stopa",
+   "lac": "pes",
+   "opis": "U żółwi lądowych okrągła jak u słonia, z krótkimi palcami."
+  },
+  "kregi-ogonowe": {
+   "nazwa": "Kręgi ogonowe",
+   "lac": "vertebrae caudales",
+   "opis": "U samców ogon jest zwykle dłuższy i grubszy, a otwór kloaki leży dalej od pancerza."
+  },
+  "pluca": {
+   "nazwa": "Płuca",
+   "lac": "pulmones",
+   "opis": "Leżą pod samym sklepieniem karapaksu. Poruszają nimi mięśnie brzucha i nóg, bo żebra są nieruchome."
+  },
+  "serce": {
+   "nazwa": "Serce",
+   "lac": "cor",
+   "opis": "Ma dwa przedsionki i jedną, częściowo przegrodzoną komorę. Żółw może kierować krew z pominięciem płuc, gdy nurkuje."
+  },
+  "watroba": {
+   "nazwa": "Wątroba",
+   "lac": "hepar",
+   "opis": "Duża, sięga przez całą szerokość ciała. Magazynuje między innymi witaminę A."
+  },
+  "zoladek": {
+   "nazwa": "Żołądek",
+   "lac": "gaster",
+   "opis": "Leży po lewej stronie. Tu zaczyna się powolne trawienie roślin."
+  },
+  "jelita": {
+   "nazwa": "Jelita",
+   "lac": "intestinum",
+   "opis": "U roślinożerców długie. W jelicie grubym bakterie fermentują błonnik z trawy, dlatego dieta z owoców im szkodzi."
+  },
+  "nerki": {
+   "nazwa": "Nerki",
+   "lac": "renes",
+   "opis": "Leżą z tyłu, pod pancerzem. Wydalają kwas moczowy jako białą papkę, co oszczędza wodę."
+  },
+  "pecherz": {
+   "nazwa": "Pęcherz moczowy",
+   "lac": "vesica urinaria",
+   "opis": "Duży zbiornik na wodę. Przestraszony żółw może go opróżnić, a na sawannie to realna strata. Nie podnoś go bez potrzeby."
+  },
+  "tchawica": {
+   "nazwa": "Tchawica",
+   "lac": "trachea",
+   "opis": "Prowadzi powietrze wzdłuż szyi i musi się zginać razem z nią."
+  },
+  "przelyk": {
+   "nazwa": "Przełyk",
+   "lac": "oesophagus",
+   "opis": "U żółwi morskich wyłożony kolcami skierowanymi w dół, które zatrzymują meduzy."
+  },
+  "kloaka": {
+   "nazwa": "Kloaka",
+   "lac": "cloaca",
+   "opis": "Wspólne ujście jelit, moczu i dróg rozrodczych. Niektóre żółwie wodne pobierają przez nią tlen z wody."
+  },
+  "karapaks": {
+   "nazwa": "Karapaks",
+   "lac": "carapax",
+   "opis": "Górna część pancerza: kopulasta na lądzie, spłaszczona w słodkiej wodzie, opływowa w morzu."
+  },
+  "plastron": {
+   "nazwa": "Plastron",
+   "lac": "plastron",
+   "opis": "Spód pancerza. U żółwia pudełkowego ma zawias i zamyka się jak wieko."
+  },
+  "glowa": {
+   "nazwa": "Głowa",
+   "lac": "caput",
+   "opis": "Żółw lądowy chowa ją w całości. Żółw morski już tego nie potrafi."
+  },
+  "noga-przednia": {
+   "nazwa": "Noga przednia",
+   "opis": "Kolumna z łuskami na lądzie, łapa z błoną w stawie, płetwa w morzu. Ta sama kończyna, trzy sposoby życia."
+  },
+  "noga-tylna": {
+   "nazwa": "Noga tylna",
+   "opis": "Samice wszystkich gatunków kopią nią gniazdo. U morskich poza tym głównie steruje."
+  },
+  "ogon": {
+   "nazwa": "Ogon",
+   "lac": "cauda",
+   "opis": "Krótki u większości, bardzo długi u żółwia jaszczurowatego."
+  }
+ }
+}

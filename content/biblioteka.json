@@ -1,0 +1,344 @@
+{
+ "zrodla": [
+  {
+   "id": "mongabay",
+   "tytul": "Mongabay: raport o 54% zagrożonych gatunków żółwi (2025)",
+   "url": "https://news.mongabay.com/2025/08/new-report-warns-54-of-turtles-and-tortoises-are-at-risk-of-extinction/"
+  },
+  {
+   "id": "raport",
+   "tytul": "Turtles in Trouble 2025, Turtle Conservation Coalition (PDF)",
+   "url": "https://iucn-tftsg.org/wp-content/uploads/file/Top%2025/TCC_2025_Turtles-in-Trouble.lr_.pdf"
+  },
+  {
+   "id": "checklist",
+   "tytul": "Turtles of the World Checklist, 10. wydanie, IUCN TFTSG",
+   "url": "https://iucn-tftsg.org/checklists/turtles-of-the-world-checklist-10th-edition/"
+  },
+  {
+   "id": "gios",
+   "tytul": "Monitoring żółwia błotnego 2024, GIOŚ (PDF)",
+   "url": "https://siedliska.gios.gov.pl/images/pliki_pdf/wyniki/2023-2025/dla_zwierzat/Zolw_blotny_2024.pdf"
+  },
+  {
+   "id": "gdos",
+   "tytul": "Światowy Dzień Żółwia, Generalna Dyrekcja Ochrony Środowiska",
+   "url": "https://www.gov.pl/web/gdos/swiatowy-dzien-zolwia"
+  },
+  {
+   "id": "karoo",
+   "tytul": "Ruch i rewiry żółwia lamparciego w Karoo, Movement Ecology 2017",
+   "url": "https://movementecologyjournal.biomedcentral.com/articles/10.1186/s40462-017-0096-y"
+  },
+  {
+   "id": "rvc",
+   "tytul": "Leopard tortoise care 2024, Royal Veterinary College (PDF)",
+   "url": "https://rvc.ac.uk/Media/Default/Beaumont%20Sainsbury%20Animal%20Hospital/EXOTICS/Animal%20Care%20Factsheets/Leopard%20tortoise%20care%202024%20jh.pdf"
+  },
+  {
+   "id": "oceanic",
+   "tytul": "Zmiana statusu żółwia zielonego 2025, Oceanic Society",
+   "url": "https://www.oceanicsociety.org/news-and-announcements/green-sea-turtle-status-improvement-2025/"
+  },
+  {
+   "id": "piramidy",
+   "tytul": "Wiesner i Iben 2003: wilgotność, białko i piramidki u młodych C. sulcata",
+   "url": "https://czaw.org/keyword/geochelone-sulcata"
+  },
+  {
+   "id": "wroclaw",
+   "tytul": "Jak zarejestrować rzadkie gatunki zwierząt, Wrocław",
+   "url": "https://www.wroclaw.pl/poradnik-mieszkanca/pytanie/jak-zarejestrowac-rzadkie-gatunki-zwierzat"
+  },
+  {
+   "id": "wloclawek",
+   "tytul": "Zgłoszenie do rejestru zwierząt, powiat włocławski",
+   "url": "https://samorzad.gov.pl/web/powiat-wloclawski/zgloszenie-do-rejestru-zwierzat-nalezacych-do-gatunkow-podlegajacych-ograniczeniom"
+  },
+  {
+   "id": "darwin",
+   "tytul": "Charles Darwin, The Voyage of the Beagle, rozdz. XVII, Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/944"
+  },
+  {
+   "id": "white",
+   "tytul": "Gilbert White, The Natural History of Selborne, Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1408"
+  },
+  {
+   "id": "wiki-pancerz",
+   "tytul": "Wikipedia: Turtle shell",
+   "url": "https://en.wikipedia.org/wiki/Turtle_shell"
+  },
+  {
+   "id": "wiki-zolwie",
+   "tytul": "Wikipedia: Turtle",
+   "url": "https://en.wikipedia.org/wiki/Turtle"
+  },
+  {
+   "id": "eunoto",
+   "tytul": "Wikipedia: Eunotosaurus",
+   "url": "https://en.wikipedia.org/wiki/Eunotosaurus"
+  },
+  {
+   "id": "smithsonian",
+   "tytul": "Wikipedia: Odontochelys",
+   "url": "https://en.wikipedia.org/wiki/Odontochelys"
+  },
+  {
+   "id": "uzh",
+   "tytul": "Wikipedia: Stupendemys",
+   "url": "https://en.wikipedia.org/wiki/Stupendemys"
+  },
+  {
+   "id": "bojanus",
+   "tytul": "Wikipedia: Ludwig Heinrich Bojanus",
+   "url": "https://en.wikipedia.org/wiki/Ludwig_Heinrich_Bojanus"
+  },
+  {
+   "id": "wiki-galapagos",
+   "tytul": "Wikipedia: Galápagos tortoise",
+   "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_tortoise"
+  },
+  {
+   "id": "wiki-malowany",
+   "tytul": "Wikipedia: Painted turtle",
+   "url": "https://en.wikipedia.org/wiki/Painted_turtle"
+  },
+  {
+   "id": "wiki-zielony",
+   "tytul": "Wikipedia: Green sea turtle",
+   "url": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+  },
+  {
+   "id": "wiki-gwiazdzisty",
+   "tytul": "Wikipedia: Indian star tortoise",
+   "url": "https://en.wikipedia.org/wiki/Indian_star_tortoise"
+  },
+  {
+   "id": "wiki-sepi",
+   "tytul": "Wikipedia: Alligator snapping turtle",
+   "url": "https://en.wikipedia.org/wiki/Alligator_snapping_turtle"
+  },
+  {
+   "id": "wiki-matamata",
+   "tytul": "Wikipedia: Mata mata",
+   "url": "https://en.wikipedia.org/wiki/Mata_mata"
+  },
+  {
+   "id": "wiki-chinski",
+   "tytul": "Wikipedia: Chinese softshell turtle",
+   "url": "https://en.wikipedia.org/wiki/Chinese_softshell_turtle"
+  },
+  {
+   "id": "wiki-ozdobny",
+   "tytul": "Wikipedia: Pond slider",
+   "url": "https://en.wikipedia.org/wiki/Pond_slider"
+  },
+  {
+   "id": "wiki-szylkretowy",
+   "tytul": "Wikipedia: Hawksbill sea turtle",
+   "url": "https://en.wikipedia.org/wiki/Hawksbill_sea_turtle"
+  },
+  {
+   "id": "wiki-oliwkowy",
+   "tytul": "Wikipedia: Olive ridley sea turtle",
+   "url": "https://en.wikipedia.org/wiki/Olive_ridley_sea_turtle"
+  },
+  {
+   "id": "wiki-skorzasty",
+   "tytul": "Wikipedia: Leatherback sea turtle",
+   "url": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle"
+  },
+  {
+   "id": "raine",
+   "tytul": "Wikipedia: Raine Island",
+   "url": "https://en.wikipedia.org/wiki/Raine_Island"
+  },
+  {
+   "id": "lafeber",
+   "tytul": "Care of the Leopard Tortoise, LafeberVet (PDF)",
+   "url": "https://lafeber.com/vet/wp-content/uploads/Leopard-Tortoise-Latney2.pdf"
+  },
+  {
+   "id": "vca",
+   "tytul": "Common diseases of pet tortoises, VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/common-diseases-of-tortoises"
+  },
+  {
+   "id": "merck",
+   "tytul": "Reptiles, Merck Veterinary Manual",
+   "url": "https://www.merckvetmanual.com/all-other-pets/reptiles"
+  },
+  {
+   "id": "zolwinfo",
+   "tytul": "Żółw lamparci, zolw.info",
+   "url": "https://www.zolw.info/printpdf/zolwie-ladowe/stigmochelys-geochelone-pardalis-zolw-lamparci"
+  }
+ ],
+ "filmy": [
+  {
+   "id": "ted-pancerz",
+   "tytul": "How turtle shells evolved… twice",
+   "kanal": "TED-Ed",
+   "yt": "W9wAfqBd_T0",
+   "jezyk": "en",
+   "opis": "Pancerz w pięć minut. Najlepszy film na początek."
+  },
+  {
+   "id": "eons",
+   "tytul": "Historia pochodzenia żółwi",
+   "kanal": "PBS Eons",
+   "yt": "fLjXIFvafSE",
+   "jezyk": "en",
+   "opis": "Skamieniałości i spór o żebra."
+  },
+  {
+   "id": "relikt",
+   "tytul": "Żółw błotny. Osobliwy relikt polskiej przyrody",
+   "kanal": "zwiastun filmu",
+   "yt": "D1bh1QWEMWM",
+   "jezyk": "pl",
+   "opis": "Zwiastun. Całego filmu szukaj na TVP VOD."
+  },
+  {
+   "id": "borowiec",
+   "tytul": "Rezerwat Borowiec",
+   "kanal": "",
+   "yt": "5BOK2sKqB5U",
+   "jezyk": "pl",
+   "opis": "Rezerwat żółwia błotnego."
+  },
+  {
+   "id": "praktyki",
+   "tytul": "Dobre praktyki w ochronie żółwia błotnego",
+   "kanal": "",
+   "yt": "RBRXY4E7O-g",
+   "jezyk": "pl",
+   "opis": "Jak przyrodnicy pomagają na lęgowiskach."
+  },
+  {
+   "id": "jedyny",
+   "tytul": "Żółw błotny, jedyny polski żółw",
+   "kanal": "",
+   "yt": "sTkVAczpq3s",
+   "jezyk": "pl",
+   "opis": "Krótkie wprowadzenie."
+  },
+  {
+   "id": "morski-ted",
+   "tytul": "The survival of the sea turtle",
+   "kanal": "TED-Ed, Scott Gass",
+   "yt": "Ub6HIC6ArBo",
+   "jezyk": "en",
+   "opis": "Droga od gniazda do oceanu."
+  },
+  {
+   "id": "przyneta",
+   "tytul": "Przynęta żółwia sępiego",
+   "kanal": "",
+   "yt": "gC13oJjkwnM",
+   "jezyk": "en",
+   "opis": "Język udający robaka, z bliska."
+  },
+  {
+   "id": "opieka",
+   "tytul": "Opieka nad żółwiem lamparcim",
+   "kanal": "",
+   "yt": "6lf7TtFlji4",
+   "jezyk": "en",
+   "opis": "Porównaj z tabelą z lekcji. Internetowe porady różnią się od weterynaryjnych."
+  },
+  {
+   "id": "mlode",
+   "tytul": "Młode żółwie lamparcie",
+   "kanal": "",
+   "yt": "o8q03Y7jc1Y",
+   "jezyk": "en",
+   "opis": "Jak wygląda Teksas w miniaturze."
+  },
+  {
+   "id": "klucie",
+   "tytul": "Wspólne wykluwanie żółwi",
+   "kanal": "",
+   "yt": "00gLBQQ169M",
+   "jezyk": "en",
+   "opis": "Młode wychodzą razem."
+  }
+ ],
+ "ksiazki": [
+  {
+   "tytul": "Żółwie lądowe",
+   "autor": "Reiner Praschag",
+   "wydanie": "",
+   "jezyk": "pl",
+   "opis": "Przegląd gatunków lądowych i hodowli."
+  },
+  {
+   "tytul": "Żółwie wodno-lądowe. Hodowla i choroby",
+   "autor": "Aleksandra Maluta",
+   "wydanie": "",
+   "jezyk": "pl",
+   "opis": "Do modułów B3 i C2."
+  },
+  {
+   "tytul": "Żółw stepowy",
+   "autor": "Marcin Jan Gorazdowski",
+   "wydanie": "",
+   "jezyk": "pl",
+   "opis": "Monografia jednego gatunku."
+  },
+  {
+   "tytul": "Żółwie w domu",
+   "autor": "Gosławski, Hryniewicz",
+   "wydanie": "1990",
+   "jezyk": "pl",
+   "opis": "Klasyka. Zalecenia dotyczące światła i diety są już nieaktualne."
+  },
+  {
+   "tytul": "Żółwie",
+   "autor": "Hartmut Wilke",
+   "wydanie": "",
+   "jezyk": "pl",
+   "opis": "Poradnik dla początkujących."
+  },
+  {
+   "tytul": "Turtles of the World: A Guide to Every Family",
+   "autor": "Princeton University Press",
+   "wydanie": "ISBN 9780691223223",
+   "jezyk": "en",
+   "opis": "Wszystkie rodziny żółwi w jednym tomie."
+  },
+  {
+   "tytul": "Of Time and Turtles",
+   "autor": "Sy Montgomery",
+   "wydanie": "",
+   "jezyk": "en",
+   "opis": "O ludziach, którzy sklejają potrącone żółwie. Do czytania, nie do nauki."
+  },
+  {
+   "tytul": "The Voyage of the Beagle",
+   "autor": "Charles Darwin",
+   "wydanie": "rozdz. XVII",
+   "jezyk": "en",
+   "opis": "Rozdział o Galápagos, za darmo w Project Gutenberg.",
+   "url": "https://www.gutenberg.org/ebooks/944"
+  },
+  {
+   "tytul": "The Natural History of Selborne",
+   "autor": "Gilbert White",
+   "wydanie": "1789",
+   "jezyk": "en",
+   "opis": "Listy z żółwiem w ogrodzie, za darmo w Project Gutenberg.",
+   "url": "https://www.gutenberg.org/ebooks/1408"
+  },
+  {
+   "tytul": "Anatome testudinis Europaeae",
+   "autor": "Ludwig Heinrich Bojanus",
+   "wydanie": "Wilno 1819–1821",
+   "jezyk": "la",
+   "opis": "Atlas anatomii żółwia błotnego. Skany na Wikimedia Commons.",
+   "url": "https://commons.wikimedia.org/wiki/Category:Anatome_testudinis_Europaeae"
+  }
+ ]
+}
