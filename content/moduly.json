@@ -219,6 +219,28 @@
     {
       "id": "C2",
       "sciezka": "C",
+      "slug": "terrarium",
+      "tytul": "Terrarium i woliera",
+      "krotko": "Budowa, czujniki klimatu i wybieg na lato.",
+      "otoczenie": true,
+      "lekcje": [
+        {
+          "slug": "01-budowa",
+          "tytul": "Budowa terrarium"
+        },
+        {
+          "slug": "02-czujniki",
+          "tytul": "Klimat pod kontrolą"
+        },
+        {
+          "slug": "03-woliera",
+          "tytul": "Woliera na zewnątrz"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "sciezka": "C",
       "slug": "choroby",
       "tytul": "Choroby",
       "krotko": "Co widać wcześnie i kiedy jechać do lekarza.",
@@ -234,7 +256,7 @@
       ]
     },
     {
-      "id": "C3",
+      "id": "C4",
       "sciezka": "C",
       "slug": "ochrona",
       "tytul": "Ochrona i liczebność",

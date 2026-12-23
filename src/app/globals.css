@@ -415,6 +415,7 @@ li {
   font-size: var(--bh-text-size-dense);
 }
 .prose pre {
+  line-height: var(--bh-text-leading-normal);
   padding: var(--bh-padding-block) var(--bh-padding-inline);
   overflow-x: auto;
   border-radius: var(--bh-radius-surface);
@@ -2005,4 +2006,190 @@ li {
   .modele .bh-segmented__label {
     padding-inline: var(--bh-gap-tight);
   }
+}
+
+/* The ground round the shell: the module about the terrarium. */
+.skorupa__ziemia {
+  fill: #2a1e13;
+  stroke: #5a452c;
+  stroke-width: 6;
+  transition: fill var(--in-dur-base) var(--in-ease-out);
+}
+.skorupa__trawa {
+  fill: none;
+  stroke: #5a452c;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+.skorupa__teren:hover .skorupa__ziemia {
+  fill: #382919;
+}
+.skorupa__teren[data-gotowa] .skorupa__ziemia {
+  fill: #4a3a1f;
+  stroke: #d9a441;
+}
+.skorupa__teren[data-gotowa] .skorupa__trawa {
+  stroke: #9dbb5e;
+}
+.skorupa__teren:focus-visible .skorupa__ziemia {
+  stroke: #ffb4c3;
+}
+
+/* Labelled drawings in lessons. The colours are the things' own, the same in both themes, on a light sheet. */
+.schemat,
+.uklad,
+.sterownik {
+  margin: var(--bh-gap-loose) 0 var(--in-space-block);
+  font-family: var(--in-font-ui);
+}
+.schemat > div {
+  overflow: hidden;
+  border-radius: var(--in-radius);
+  background: #f7f3e4;
+}
+.schemat svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.schemat figcaption ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--bh-gap-snug) var(--bh-padding-section);
+  margin: var(--bh-gap-loose) 0 0;
+  padding-left: 1.4em;
+  font-size: var(--bh-text-size-body);
+  line-height: var(--bh-text-leading-normal);
+}
+.schemat figcaption li::marker {
+  color: var(--in-akcent);
+  font-weight: var(--bh-text-weight-heading);
+}
+.schemat__nr circle {
+  fill: #b0254c;
+  stroke: #f7f3e4;
+  stroke-width: 3;
+}
+.schemat__nr text {
+  fill: #fffaf6;
+  font-size: 20px;
+  font-weight: 600;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.schemat__linia {
+  fill: none;
+  stroke: #3a2a1a;
+  stroke-width: 3;
+}
+.schemat__siatka {
+  fill: none;
+  stroke: #6b6255;
+  stroke-width: 3;
+  stroke-dasharray: 5 4;
+}
+.schemat__ziemia { fill: #a37c50; }
+.schemat__mokro { fill: #6f5032; }
+.schemat__sciana { fill: #5c3d20; }
+.schemat__drewno { fill: #c08f55; }
+.schemat__metal { fill: #6e6a63; }
+.schemat__glina { fill: #b5633a; }
+.schemat__cien { fill: #2b1c10; }
+.schemat__woda { fill: #4f93b0; }
+.schemat__cieplo { fill: #f0a62c; fill-opacity: 0.35; }
+.schemat__slonce { fill: #f0a62c; }
+.schemat__trawnik,
+.schemat__krzew { fill: #6f9140; }
+.schemat__trawa { fill: none; stroke: #56752f; stroke-width: 4; stroke-linecap: round; }
+.schemat__pancerz { fill: #d9a441; }
+.schemat__skora { fill: #94713f; }
+.schemat__oko { fill: #21160d; }
+
+.uklad {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--bh-gap-loose);
+}
+.uklad > div {
+  padding: var(--bh-padding-section);
+  border-radius: var(--in-radius);
+  background: var(--in-papier);
+}
+.uklad h3,
+.uklad p {
+  margin: 0;
+}
+.uklad p {
+  color: var(--bh-text-secondary);
+  font-size: var(--bh-text-size-body);
+}
+.uklad ol {
+  display: grid;
+  gap: var(--bh-padding-section);
+  margin: var(--bh-gap-loose) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.uklad li {
+  position: relative;
+  margin: 0;
+  padding: var(--bh-padding-block) var(--bh-padding-inline);
+  border-radius: var(--bh-radius-field);
+  border: 1px solid var(--in-linia);
+  background: var(--bh-surface-raised);
+  font-size: var(--bh-text-size-body);
+  font-weight: var(--bh-text-weight-emphasis);
+  text-align: center;
+}
+.uklad li + li::before {
+  content: '';
+  position: absolute;
+  bottom: calc(100% + var(--bh-gap-tight));
+  left: calc(50% - 6px);
+  border: 6px solid transparent;
+  border-top: 10px solid var(--in-akcent);
+  border-bottom: 0;
+}
+
+.sterownik {
+  display: grid;
+  gap: var(--bh-gap-loose);
+  padding: var(--bh-padding-section);
+  border-radius: var(--in-radius);
+  background: var(--in-papier);
+}
+.sterownik__wybor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bh-gap-normal);
+}
+.prose .sterownik__rady {
+  display: grid;
+  align-content: start;
+  gap: var(--bh-gap-snug);
+  min-height: 6.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.prose .sterownik__rady li {
+  margin: 0;
+  border: 1px solid var(--in-linia);
+  padding: var(--bh-gap-normal) var(--bh-padding-inline);
+  border-radius: var(--bh-radius-field);
+  background: var(--bh-surface-raised);
+  font-size: var(--bh-text-size-body);
+}
+.sterownik__rady strong {
+  display: block;
+}
+.sterownik__rady [data-stan='dobrze'] strong {
+  color: var(--in-ziel);
+}
+.sterownik__rady [data-stan='popraw'] strong {
+  color: var(--in-zloto);
+}
+.prose .sterownik__rady li[data-stan='alarm'] {
+  background: var(--in-akcent);
+  color: var(--bh-text-on-accent);
 }

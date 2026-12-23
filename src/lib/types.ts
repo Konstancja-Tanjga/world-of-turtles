@@ -18,6 +18,8 @@ export type Modul = {
   krotko: string;
   /** The scene of the 3D models the module works with, if any. */
   model?: string;
+  /** The module that is the ground round the shell on the map, not one of its 13 scutes. */
+  otoczenie?: boolean;
   lekcje: LekcjaModulu[];
 };
 

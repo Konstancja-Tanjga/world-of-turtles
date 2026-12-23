@@ -9,6 +9,8 @@ import { film, scenaBudowy, zdjecie, zrodlo } from '@/lib/content';
 import { ArticleMargin } from './ds';
 import { FilmView } from './FilmView';
 import { Model3D } from './Model3D';
+import { Schemat } from './Schemat';
+import { SterownikView } from './SterownikView';
 import { Zdjecie } from './Zdjecie';
 
 type Attrs = Record<string, unknown> & { children?: ReactNode };
@@ -46,6 +48,8 @@ function rehypeIdNaglowkow() {
  *   <zdjecie data-id="…">          a photo from content/zdjecia.json, with its credit
  *   <film data-id="…">             a YouTube film from content/biblioteka.json
  *   <model-3d data-scena="…">      a scene of the 3D model
+ *   <schemat data-id="…">          a labelled drawing from Schemat.tsx
+ *   <sterownik>                   the climate rules to try out
  *   <zrodla data-id="… …">         the lesson's sources (ids separated by spaces)
  */
 const lessonTags = {
@@ -56,6 +60,8 @@ const lessonTags = {
       <Model3D scena={scenaBudowy(attr(props, 'data-scena'))} />
     </div>
   ),
+  schemat: (props: Attrs) => <Schemat id={attr(props, 'data-id')} />,
+  sterownik: () => <SterownikView />,
   zrodla: (props: Attrs) => (
     <aside className="zrodla" aria-label="Źródła">
       <p className="zrodla__tytul">Źródła</p>

@@ -20,8 +20,8 @@ export default function Home() {
           <div className="hero__tekst">
             <h1 className="hero__tytul">{NAZWA}</h1>
             <p className="hero__lead">
-              Trzynaście dużych tarczek to moduły, dwadzieścia cztery brzeżne to gatunki. Ucz się, a skorupa nabierze
-              wzoru żółwia lamparciego.
+              Trzynaście dużych tarczek i terrarium dookoła to moduły, a dwadzieścia cztery brzeżne to gatunki. Ucz się, a
+              skorupa nabierze wzoru żółwia lamparciego.
             </p>
             <div className="hero__akcje">
               <StartKursu moduly={moduly.map((m) => ({ slug: m.slug, id: m.id, lekcje: m.lekcje }))} />
@@ -31,7 +31,7 @@ export default function Home() {
             </div>
           </div>
           <Skorupa
-            moduly={moduly.map(({ slug, id, tytul, lekcje }) => ({ slug, id, tytul, lekcje }))}
+            moduly={moduly.map(({ slug, id, tytul, lekcje, otoczenie }) => ({ slug, id, tytul, lekcje, otoczenie }))}
             gatunki={gatunki.map(({ id, nazwa }) => ({ id, nazwa }))}
           />
         </div>

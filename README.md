@@ -1,6 +1,6 @@
 # World of Turtles
 
-Prywatny kurs o żółwiach po polsku: 13 modułów (28 lekcji z quizami), atlas 24 gatunków, modele 3D budowy żółwia,
+Prywatny kurs o żółwiach po polsku: 14 modułów (31 lekcji z quizami), atlas 24 gatunków, modele 3D budowy żółwia,
 fiszki, wyścig z żółwiem Teksas, dziennik opieki i biblioteka. Pomysł i zdjęcia Teksas: Konstancja Tanjga-Nawrot.
 
 ## Uruchomienie

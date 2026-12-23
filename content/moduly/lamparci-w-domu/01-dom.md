@@ -22,7 +22,7 @@ Teksas na zdjęciach jest jeszcze młodym żółwiem, więc to dla Teksas ważny
 
 ## Miejsce
 
-Największe, jakie możesz dać. Latem słoneczny wybieg z cieniem, płotem bez prześwitów i zabezpieczeniem przed psem. Psy należą do najczęstszych sprawców urazów pancerza.
+Największe, jakie możesz dać. Latem słoneczny wybieg z cieniem, płotem bez prześwitów i zabezpieczeniem przed psem. Psy należą do najczęstszych sprawców urazów pancerza. Jak to zbudować, pokazuje moduł [Terrarium i woliera](../terrarium/README.md).
 
 <zdjecie data-id="teksas-hibiskus">
 

@@ -174,6 +174,61 @@
    "id": "zolwinfo",
    "tytul": "Żółw lamparci, zolw.info",
    "url": "https://www.zolw.info/printpdf/zolwie-ladowe/stigmochelys-geochelone-pardalis-zolw-lamparci"
+  },
+  {
+   "id": "rvc-wybieg",
+   "tytul": "Outdoor tortoise care 2024, Royal Veterinary College (PDF)",
+   "url": "https://rvc.ac.uk/Media/Default/Beaumont%20Sainsbury%20Animal%20Hospital/EXOTICS/Animal%20Care%20Factsheets/Outdoor%20tortoise%20care%202024%20jh.pdf"
+  },
+  {
+   "id": "zolwinfo-budowa",
+   "tytul": "Budowa terrarium dla żółwia, zolw.info",
+   "url": "https://www.zolw.info/printpdf/hodowla/wybieg-i-terrarium/budowa-terrarium-dla-zolwia"
+  },
+  {
+   "id": "zolwinfo-wybieg",
+   "tytul": "Budowa i urządzenie wybiegu dla żółwia, zolw.info",
+   "url": "https://www.zolw.info/printpdf/hodowla/wybieg-i-terrarium/budowa-i-urzadzenie-wybiegu-dla-zolwia"
+  },
+  {
+   "id": "uvtool",
+   "tytul": "How much UVB does my reptile need? The UV-Tool, Baines i in. 2016",
+   "url": "https://jzar.org/jzar/article/view/150"
+  },
+  {
+   "id": "lafeber-uvb",
+   "tytul": "UVB Lighting for Reptiles, LafeberVet",
+   "url": "https://lafeber.com/vet/uvb-lighting-for-reptiles/"
+  },
+  {
+   "id": "termostaty",
+   "tytul": "Rodzaje termostatów i grzałek, Swell Reptiles",
+   "url": "https://www.reptiles.swelluk.com/help-guides/thermostat-faqs/"
+  },
+  {
+   "id": "tpg",
+   "tytul": "Leopard tortoise care sheet, Tortoise Protection Group (PDF)",
+   "url": "https://www.tortoise-protection-group.org.uk/site/files/LeopardcaresheetMay08.pdf"
+  },
+  {
+   "id": "reptiles",
+   "tytul": "Leopard Tortoise Care, Reptiles Magazine",
+   "url": "https://reptilesmagazine.com/?p=883"
+  },
+  {
+   "id": "sht40",
+   "tytul": "Czujnik SHT40, Sensirion",
+   "url": "https://sensirion.com/products/catalog/SHT40"
+  },
+  {
+   "id": "esphome",
+   "tytul": "Termostat w ESPHome, dokumentacja",
+   "url": "https://esphome.io/components/climate/thermostat/"
+  },
+  {
+   "id": "ha",
+   "tytul": "Termostat w Home Assistant, dokumentacja",
+   "url": "https://www.home-assistant.io/integrations/generic_thermostat/"
   }
  ],
  "filmy": [
@@ -264,6 +319,22 @@
    "yt": "00gLBQQ169M",
    "jezyk": "en",
    "opis": "Młode wychodzą razem."
+  },
+  {
+   "id": "czujniki",
+   "tytul": "Kilka czujników, ESP32 i Home Assistant",
+   "kanal": "Byte My Bits",
+   "yt": "M3YetBHXsaU",
+   "jezyk": "en",
+   "opis": "Podłączenie czujników krok po kroku. Nie o żółwiach, ale układ jest ten sam."
+  },
+  {
+   "id": "woliera",
+   "tytul": "Wybieg żółwia lamparciego na zewnątrz",
+   "kanal": "",
+   "yt": "-gnCKZXm5vo",
+   "jezyk": "en",
+   "opis": "Zobacz, jak ktoś to urządził, i porównaj z listą z lekcji."
   }
  ],
  "ksiazki": [
