@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { kluczLekcji, usePostep } from '@/lib/postep';
-import { BRZEZNE, DUZE, OBRYS, pierscien, plama, SZER, type Tarczka, WYS } from '@/lib/skorupa';
+import { BRZEZNE, CIALO, DUZE, OBRYS, OCZY, pierscien, plama, SZER, type Tarczka, WYS } from '@/lib/skorupa';
 import { useZnane } from '@/lib/znane';
 
 type ModulMapy = { slug: string; id: string; tytul: string; lekcje: { slug: string }[]; otoczenie?: boolean };
@@ -65,10 +65,12 @@ export function Skorupa({ moduly, gatunki }: { moduly: ModulMapy[]; gatunki: Gat
           </Link>
         )}
         <g className="skorupa__cialo" aria-hidden="true">
-          <path d="M252 60C246 -10 258 -70 300 -74S354 -10 348 60Z" />
-          <path d="M96 150C40 118 -8 96 -22 128S20 220 66 236ZM504 150C560 118 608 96 622 128S580 220 534 236ZM92 560C40 600 2 640 26 668S110 664 150 624ZM508 560C560 600 598 640 574 668S490 664 450 624ZM284 690L300 762L316 690Z" />
-          <circle className="skorupa__oko" cx="275" cy="-34" r="5" />
-          <circle className="skorupa__oko" cx="325" cy="-34" r="5" />
+          {CIALO.map((d) => (
+            <path key={d} d={d} />
+          ))}
+          {OCZY.map(([x, y]) => (
+            <circle key={x} className="skorupa__oko" cx={x} cy={y} r="5" />
+          ))}
         </g>
         <path className="skorupa__szew" d={OBRYS} />
         {BRZEZNE.map((t, i) => {
