@@ -87,7 +87,7 @@ Zdjęcia gatunków pochodzą z Wikimedia Commons i mają własne licencje (Creat
 ## Rodzina kursów
 
 - [World of Raptors](https://www.worldofraptors.com) o ptakach drapieżnych i sowach ([repozytorium](https://github.com/Konstancja-Tanjga/world-of-raptors))
-- [World of Sketches](https://www.worldofsketches.com) o ilustracji naukowej ([repozytorium](https://github.com/Konstancja-Tanjga/ilustracja-naukowa))
+- [World of Sketches](https://www.worldofsketches.com) o ilustracji naukowej ([repozytorium](https://github.com/Konstancja-Tanjga/world-of-sketches))
 - **World of Turtles** o żółwiach
 
 ## Autorstwo

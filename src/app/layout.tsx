@@ -35,7 +35,6 @@ export const metadata: Metadata = {
   // A page's preview takes its own title and description; the card (opengraph-image.tsx) is shared by all.
   openGraph: { type: 'website', locale: 'pl_PL', siteName: NAZWA },
   twitter: { card: 'summary_large_image', site: X, creator: X },
-  robots: { index: false, follow: false }, // a private course: the link works, search engines stay out
 };
 
 export const viewport: Viewport = {
