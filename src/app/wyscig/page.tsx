@@ -4,7 +4,7 @@ import { WyscigView } from '@/components/WyscigView';
 import { gatunki, pytaniaKursu, zdjecie } from '@/lib/content';
 import { czyPoziom, poprawKod } from '@/lib/wyscig';
 
-export const metadata: Metadata = { title: 'Wyścig z żółwiem Teksas', description: 'Dziesięć dobrych odpowiedzi, zanim żółw dojdzie do hibiskusa.' };
+export const metadata: Metadata = { title: 'Wyścig z żółwiem Teksas', description: 'Dziesięć dobrych odpowiedzi, zanim żółw dojdzie do hibiskusa.', alternates: { canonical: '/wyscig' } };
 
 export default async function WyscigPage({ searchParams }: PageProps<'/wyscig'>) {
   const { kod, poziom } = await searchParams;

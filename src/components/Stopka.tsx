@@ -9,7 +9,7 @@ export function Stopka() {
       <div className="stopka__wnetrze">
         <div>
           <p className="stopka__nazwa">{NAZWA}</p>
-          <p>Prywatny kurs o żółwiach lądowych, słodkowodnych i morskich.</p>
+          <p>Kurs o żółwiach lądowych, słodkowodnych i morskich.</p>
           <p className="stopka__autorzy">
             Pomysł i zdjęcia Teksas: <strong>{AUTORKA}</strong>. Treść i kod: razem z Claude (Anthropic).
           </p>

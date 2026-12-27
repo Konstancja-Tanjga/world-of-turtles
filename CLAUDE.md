@@ -2,7 +2,7 @@
 
 # World of Turtles
 
-A private Polish course about turtles, sister of World of Raptors and the scientific illustration course.
+A Polish course about turtles, sister of World of Raptors and the scientific illustration course.
 
 - Content and UI in Polish, code, comments and commits in English. The owner writes Polish.
 - The tortoise is called Teksas; the name is not declined, and Teksas's sex is unknown, so keep the wording neutral.
