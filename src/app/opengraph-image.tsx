@@ -22,6 +22,7 @@ const TEKST = '#f5eedd';
 const TEKST_DRUGI = '#d6c6a8';
 const ROG = '#d9a441';
 const SZEW = '#0e0905';
+const OKO = '#21160d';
 
 // The turtle's size and place on the card: a little turned, the rim running off the edges.
 const ZOLW = { width: 640, height: 837 };
@@ -56,7 +57,7 @@ export default async function ObrazDoUdostepniania() {
       <div
         style={{
           position: 'relative', display: 'flex', width: '100%', height: '100%', padding: 56, overflow: 'hidden', color: TEKST,
-          backgroundColor: NOC, backgroundImage: 'radial-gradient(circle at 74% 50%, #3a2716 0%, #1c130c 62%)',
+          backgroundColor: NOC, backgroundImage: 'radial-gradient(circle at 74% 50%, #3a2817 0%, #1c130c 62%)',
         }}
       >
         <svg
@@ -68,7 +69,7 @@ export default async function ObrazDoUdostepniania() {
             <path key={d} d={d} fill="#8a6a40" />
           ))}
           {OCZY.map(([x, y]) => (
-            <circle key={x} cx={x} cy={y} r={5} fill={SZEW} />
+            <circle key={x} cx={x} cy={y} r={5} fill={OKO} />
           ))}
           <path d={OBRYS} fill={SZEW} />
           {tarczki.map(({ t, i, duza }) => (
