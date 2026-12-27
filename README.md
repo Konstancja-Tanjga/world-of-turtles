@@ -13,7 +13,7 @@ Kurs online o żółwiach lądowych, słodkowodnych i morskich: skąd się wzię
 
 <img src="docs/readme/start.webp" width="100%" alt="Strona startowa: skorupa żółwia widziana z góry, na dużych tarczkach numery modułów, część tarczek już we wzorze żółwia lamparciego">
 
-Pancerz żółwia lądowego ma zwykle 13 dużych tarczek i 24 brzeżne. Tyle samo jest tu modułów na skorupie i gatunków w atlasie, a czternasty moduł, o terrarium, to teren dookoła. Zaliczony moduł i poznany gatunek wypełniają swoją tarczkę wzorem przerysowanym z pancerza Teksas.
+Pancerz żółwia lądowego ma zwykle 13 dużych tarczek i 24 brzeżne. Tyle samo jest tu modułów na skorupie i gatunków w atlasie, a czternasty moduł, o terrarium, to teren dookoła. Zaliczone moduły i poznane gatunki wypełniają swoje tarczki wzorem przerysowanym z pancerza Teksas.
 
 ## Żółw w 3D
 
@@ -45,7 +45,7 @@ Model można obracać, przecinać i rozbierać na warstwy: tarczki, płyty kostn
 
 - **Wyścig z żółwiem Teksas.** Dziesięć dobrych odpowiedzi, zanim Teksas dojdzie do hibiskusa. Kod wyzwania pozwala dwóm osobom ścigać się na tych samych pytaniach, bez serwera.
 - **Fiszki.** Gatunki i budowa wracają wtedy, gdy zaczyna się je zapominać. Powtórki układa algorytm FSRS.
-- **Terrarium.** Jak zbudować terrarium i pilnować klimatu, z gotową konfiguracją czujników dla ESPHome i Home Assistant.
+- **Terrarium.** Jak zbudować terrarium i pilnować klimatu, z gotową konfiguracją czujników (ESPHome) i alarmów (Home Assistant).
 - **Dziennik Teksas.** Codzienna opieka, masa i długość pancerza na wykresie, eksport do pliku.
 - **Biblioteka.** Pod każdą lekcją są źródła, a tu cała lista, z książkami i filmami.
 
@@ -82,7 +82,7 @@ src/lib/         odczyt treści, mapa na skorupie, model 3D, zasady wyścigu, za
 
 ## Zdjęcia
 
-Zdjęcia gatunków pochodzą z Wikimedia Commons i mają własne licencje (Creative Commons albo domena publiczna). Autor, licencja i link do każdego są w [`content/zdjecia.json`](content/zdjecia.json) i przy zdjęciach w kursie. Zostały zmniejszone. Zdjęcia i filmy Teksas oraz zdjęcie żółwia z Barbate są moje: wszystkie prawa zastrzeżone.
+Zdjęcia gatunków pochodzą z Wikimedia Commons i mają własne licencje (Creative Commons albo domena publiczna). Autor, licencja i link do każdego są w [`content/zdjecia.json`](content/zdjecia.json), a w kursie w Bibliotece i na stronie gatunku. Zostały zmniejszone. Zdjęcia i filmy Teksas oraz zdjęcie żółwia z Barbate są moje: wszystkie prawa zastrzeżone.
 
 ## Rodzina kursów
 
