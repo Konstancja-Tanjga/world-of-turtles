@@ -1,10 +1,17 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ButtonLink } from '@/components/ButtonLink';
 import { Skorupa } from '@/components/Skorupa';
 import { StartKursu } from '@/components/StartKursu';
 import { gatunki, moduly, sciezki } from '@/lib/content';
-import { NAZWA } from '@/lib/marka';
+import { AUTORKA, NAZWA } from '@/lib/marka';
+
+export const metadata: Metadata = {
+  title: { absolute: `${NAZWA}, ${AUTORKA}` },
+  alternates: { canonical: '/' },
+  openGraph: { type: 'website', locale: 'pl_PL', siteName: NAZWA, url: '/' },
+};
 
 const CWICZENIA = [
   { href: '/model', tytul: 'Model 3D', opis: 'Rozbierz żółwia na tarczki, płyty, kości i narządy.' },

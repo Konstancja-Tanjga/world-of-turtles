@@ -6,7 +6,7 @@ import './globals.css';
 import { AppFrame } from '@/components/AppFrame';
 import { ToastProvider } from '@/components/ds';
 import { konspekt } from '@/lib/content';
-import { AUTORKA, NAZWA } from '@/lib/marka';
+import { ADRES, AUTORKA, NAZWA, X } from '@/lib/marka';
 
 // Titles: an antiqua drawn for Polish, its diacritics designed in from the start.
 const poltawski = Poltawski_Nowy({
@@ -26,9 +26,15 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(ADRES),
   title: { default: NAZWA, template: `%s, ${NAZWA}` },
-  description: 'Kurs o żółwiach po polsku: historia, budowa w modelach 3D, zachowanie, gatunki świata, opieka nad żółwiem lamparcim i ochrona.',
+  // At most 160 characters, which is what a link preview shows.
+  description: `Kurs o żółwiach: historia, budowa w 3D, gatunki świata, opieka i ochrona. Pomysł i zdjęcia Teksas: ${AUTORKA}; treść, modele i kod z Claude.`,
   authors: [{ name: AUTORKA }],
+  creator: AUTORKA,
+  // A page's preview takes its own title and description; the card (opengraph-image.tsx) is shared by all.
+  openGraph: { type: 'website', locale: 'pl_PL', siteName: NAZWA },
+  twitter: { card: 'summary_large_image', site: X, creator: X },
   robots: { index: false, follow: false }, // a private course: the link works, search engines stay out
 };
 

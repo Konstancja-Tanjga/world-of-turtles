@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<'/moduly/[slug]/[le
   const { slug, lekcja } = await params;
   const plik = `moduly/${slug}/${lekcja}.md`;
   const { lead } = przygotujStroneLekcji(await czytajMarkdown(plik), plik);
-  return { title: znajdzModul(slug)?.lekcje.find((l) => l.slug === lekcja)?.tytul, description: lead ?? undefined };
+  return { title: znajdzModul(slug)?.lekcje.find((l) => l.slug === lekcja)?.tytul, description: lead?.replace(/(\*{1,2}|_{1,2})(\S(?:.*?\S)?)\1/g, '$2') };
 }
 
 const czasCzytania = (minuty: number) => (minuty === 1 ? 'około minuty' : `około ${minuty} minut`);

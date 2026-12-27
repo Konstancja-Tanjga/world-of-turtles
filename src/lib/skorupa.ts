@@ -97,6 +97,13 @@ export const BRZEZNE: Tarczka[] = Array.from({ length: 24 }, (_, i) => {
   return tarczka([...brzeg, ...luk(doo, od, WEW, 6)]);
 });
 
+/** What shows from under the shell: the head, then the legs and the tail, and the eyes on the head. */
+export const CIALO = [
+  'M252 60C246 -10 258 -70 300 -74S354 -10 348 60Z',
+  'M96 150C40 118 -8 96 -22 128S20 220 66 236ZM504 150C560 118 608 96 622 128S580 220 534 236ZM92 560C40 600 2 640 26 668S110 664 150 624ZM508 560C560 600 598 640 574 668S490 664 450 624ZM284 690L300 762L316 690Z',
+];
+export const OCZY: Punkt[] = [[275, -34], [325, -34]];
+
 export const OBRYS = doSciezki(luk(0, 2 * Math.PI, 1.02, 72).slice(0, -1));
 
 /** How far the scute's edge is from its middle in the direction `kat`. */
