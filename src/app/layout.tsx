@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   description: `Kurs o żółwiach: historia, budowa w 3D, gatunki świata, opieka i ochrona. Pomysł i zdjęcia Teksas: ${AUTORKA}; treść, modele i kod z Claude.`,
   authors: [{ name: AUTORKA }],
   creator: AUTORKA,
-  // Titles, descriptions and the card (opengraph-image.tsx) of every page come from its own metadata.
+  // A page's preview takes its own title and description; the card (opengraph-image.tsx) is shared by all.
   openGraph: { type: 'website', locale: 'pl_PL', siteName: NAZWA },
   twitter: { card: 'summary_large_image', site: X, creator: X },
   robots: { index: false, follow: false }, // a private course: the link works, search engines stay out

@@ -21,10 +21,10 @@ const NOC = '#1c130c';
 const TEKST = '#f5eedd';
 const TEKST_DRUGI = '#d6c6a8';
 const ROG = '#d9a441';
-const SZEW = '#0e0905';
-const OKO = '#21160d';
+const SZEW = '#0e0905'; // .skorupa__szew, darker than --in-szew
+const OKO = '#21160d'; // --in-szew
 
-// The turtle's size and place on the card: a little turned, the rim running off the edges.
+// The turtle's size on the card; it stands a little turned, the shell running off the bottom edge and a front leg off the right.
 const ZOLW = { width: 640, height: 837 };
 
 // Every font gets every letter on the card, so moving a line to the other font cannot leave a letter out.
