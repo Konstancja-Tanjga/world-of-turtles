@@ -267,30 +267,41 @@ function nogi(b: Budowa, g: Gatunek, id: Rodzaj) {
     ])),
     'noga-tylna', 'zewnatrz',
   );
-  b.siatka(rurka([[0, 0.02, -1.6], [0, -0.12, -1.95], [0, blotny ? -0.2 : -0.36, blotny ? -2.75 : -2.2]], (t) => 0.15 * (1 - 0.85 * t), { n: 16, k: 12, barwa: barwaSkory }), 'ogon', 'zewnatrz');
+  b.siatka(rurka([[0, 0.02, -1.6], [0, -0.12, -1.95], [0, blotny ? -0.2 : -0.36, blotny ? -2.75 : -2.2]], (t) => 0.15 * (1 - 0.97 * t), { n: 16, k: 12, barwa: barwaSkory }), 'ogon', 'zewnatrz');
 }
 
 // ---- The neck: eight vertebrae that fold into an upright S ----
 
 const PODSTAWA_SZYI = new THREE.Vector3(0, 0.62, 1.12);
 
-/** The neck's line with the head drawn in by `w` (0 out, 1 in). */
-function liniaSzyi(w: number, y: number, dalej: number) {
+/**
+ * The flat shells leave no room for the tortoise's raised neck: theirs starts
+ * low under the dome, so its cut end stays inside, and comes out under the
+ * front rim. [y, z] from the base to the head.
+ */
+const SZYJE_NISKIE: Partial<Record<Rodzaj, [number, number][]>> = {
+  blotny: [[0.12, 0.9], [-0.02, 1.35], [-0.1, 1.72], [0.1, 2.05], [0.27, 2.36]],
+  morski: [[0.1, 1.2], [0, 1.6], [-0.1, 2.05], [0, 2.35], [0.1, 2.62]],
+};
+
+/** The neck's line with the head drawn in by `w` (0 out, 1 in); only the tortoise draws it in. */
+function liniaSzyi(id: Rodzaj, w: number) {
+  const niska = SZYJE_NISKIE[id];
+  if (niska) return new THREE.CatmullRomCurve3(niska.map(([yy, z]) => new THREE.Vector3(0, yy, z)));
   const mies = (a: number, b: number) => a + (b - a) * w;
   return new THREE.CatmullRomCurve3([
     PODSTAWA_SZYI.clone(),
     new THREE.Vector3(0, mies(0.5, 0.18), mies(1.45, 0.86)),
     new THREE.Vector3(0, mies(0.42, -0.1), mies(1.85, 1.08)),
-    new THREE.Vector3(0, mies(y - 0.06, 0.1), mies(2.2 + dalej * 0.5, 1.4)),
-    new THREE.Vector3(0, mies(y, 0.2), mies(2.42 + dalej, 1.62)),
+    new THREE.Vector3(0, mies(0.49, 0.1), mies(2.2, 1.4)),
+    new THREE.Vector3(0, mies(0.55, 0.2), mies(2.42, 1.62)),
   ]);
 }
 
 function glowaIszyja(b: Budowa, g: Gatunek, id: Rodzaj, zeSrodkiem: boolean) {
-  const y = id === 'ladowy' ? 0.55 : id === 'blotny' ? 0.42 : 0.3;
-  const dalej = id === 'morski' ? 0.1 : 0;
+  const grubosc = { ladowy: 0.2, blotny: 0.17, morski: 0.25 }[id];
   const barwaSzyi: Barwa = (p) => (id === 'blotny' && szum(p.x * 5, p.z * 4) > 0.45 ? 0xd9b93c : mieszaj(g.skora, g.luska, szum(p.x * 4, p.z * 3) * 0.4 + 0.2));
-  const geoSzyi = (w: number) => rurka(liniaSzyi(w, y, dalej), (t) => (id === 'morski' ? 0.3 : 0.2) + 0.1 * (1 - t) + 0.05 * w, { n: 36, k: 18, barwa: barwaSzyi });
+  const geoSzyi = (w: number) => rurka(liniaSzyi(id, w), (t) => grubosc + 0.1 * (1 - t) + 0.05 * w, { n: 36, k: 18, barwa: barwaSzyi });
   const szyja = b.siatka(geoSzyi(0), 'glowa', 'zewnatrz');
 
   const glowa = new THREE.Group();
@@ -339,7 +350,7 @@ function glowaIszyja(b: Budowa, g: Gatunek, id: Rodzaj, zeSrodkiem: boolean) {
   if (zeSrodkiem) {
     // The windpipe and the gullet follow the neck.
     const wzdluz = (w0: number, dy: number, dx: number, koniec: Punkt[], r: number, kolor: Barwa | Kolor) => {
-      const l = liniaSzyi(w0, y, dalej);
+      const l = liniaSzyi(id, w0);
       const pkt = [1, 0.75, 0.5, 0.25, 0.08].map((t) => { const p = l.getPointAt(t); return [p.x + dx, p.y + dy, p.z] as Punkt; });
       return rurka([...pkt, ...koniec], r, { n: 60, k: 10, barwa: kolor });
     };
@@ -353,7 +364,7 @@ function glowaIszyja(b: Budowa, g: Gatunek, id: Rodzaj, zeSrodkiem: boolean) {
     if (Math.abs(w0 - teraz) < 1e-4) return;
     const pierwszy = teraz < 0;
     teraz = w0;
-    const l = liniaSzyi(w0, y, dalej);
+    const l = liniaSzyi(id, w0);
     glowa.position.copy(l.getPointAt(1));
     kregi.forEach((k, i) => {
       const t = (i + 0.5) / 8.4;
