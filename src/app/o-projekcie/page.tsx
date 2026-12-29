@@ -12,7 +12,7 @@ export default function OProjekciePage() {
       <div className="prose">
         <p>
           To trzeci kurs z rodziny: po World of Raptors i kursie ilustracji naukowej przyszła kolej na żółwie. Pomysł i
-          zdjęcia Teksas: {AUTORKA}. Treść, modele 3D i kod powstały razem z Claude (Anthropic).
+          zdjęcia Texas: {AUTORKA}. Treść, modele 3D i kod powstały razem z Claude (Anthropic).
         </p>
         <h2>Skąd są fakty</h2>
         <p>
@@ -22,11 +22,11 @@ export default function OProjekciePage() {
         <h2>Zdrowie żółwia</h2>
         <p>Lekcje o opiece i chorobach służą nauce. Diagnozę i leczenie prowadzi lekarz weterynarii, który zna gady.</p>
         <h2>Twoje dane</h2>
-        <p>Postęp, fiszki, rekordy i dziennik Teksas zostają w Twojej przeglądarce. Strona nigdzie ich nie wysyła.</p>
+        <p>Postęp, fiszki, rekordy i dziennik Texas zostają w Twojej przeglądarce. Strona nigdzie ich nie wysyła.</p>
         <h2>Zdjęcia</h2>
         <p>
           Zdjęcia gatunków pochodzą z Wikimedia Commons, na licencjach Creative Commons albo z domeny publicznej, z autorem
-          i licencją pod każdym. Zostały zmniejszone. Fotografie Teksas i żółwia z Barbate należą do autorki.
+          i licencją pod każdym. Zostały zmniejszone. Fotografie Texas i żółwia z Barbate należą do autorki.
         </p>
       </div>
     </div>

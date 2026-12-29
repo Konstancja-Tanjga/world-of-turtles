@@ -5,7 +5,7 @@ import { BRZEZNE, CIALO, DUZE, OBRYS, OCZY, pierscien, plama } from '@/lib/skoru
 /**
  * The card a link to the course shows when shared (LinkedIn, messengers): the
  * home page's night ground with the course map, every scute already in the
- * pattern of Teksas's shell. Drawn once, at build.
+ * pattern of Texas's shell. Drawn once, at build.
  */
 
 export const alt = `Żółw lamparci widziany z góry, z pełnym wzorem na tarczkach. ${NAZWA}, kurs o żółwiach, autorka: ${AUTORKA}.`;

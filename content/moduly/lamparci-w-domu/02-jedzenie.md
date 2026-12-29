@@ -2,7 +2,7 @@
 
 Żółw lamparci to kosiarka. Jego jelita są zbudowane do trawy i siana.
 
-## Talerz Teksas
+## Talerz Texas
 
 - **Większość:** trawy i siano, codziennie.
 - **Reszta:** mlecz, babka, mniszek, gwiazdnica, koniczyna, liście i kwiaty hibiskusa, opuncja bez kolców.
@@ -10,7 +10,7 @@
 - **Unikaj:** owoców. Cukier psuje pracę bakterii w jelicie.
 - **Nigdy:** karma dla psa, nabiał, chleb.
 
-<zdjecie data-id="teksas-gora">
+<zdjecie data-id="texas-gora">
 
 </zdjecie>
 

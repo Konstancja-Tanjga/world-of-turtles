@@ -126,7 +126,7 @@ function doBrzegu({ srodek: [cx, cy], punkty }: Tarczka, kat: number) {
 
 /**
  * An uneven blotch in the middle of a scute, `skala` of the way to its edge:
- * a brown one with a pale one inside it is the pattern of Teksas's shell. The
+ * a brown one with a pale one inside it is the pattern of Texas's shell. The
  * same `ziarno` draws the same blotch.
  */
 export function plama(t: Tarczka, ziarno: number, skala: number, nierowna = 0.25): string {

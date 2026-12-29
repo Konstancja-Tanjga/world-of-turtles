@@ -18,19 +18,19 @@
 
 ## Wilgotność
 
-Teksas na zdjęciach jest jeszcze młodym żółwiem, więc to dla Teksas ważny punkt: młode rosną gładziej w wilgotnym powietrzu (około 55–60%) i z wilgotną kryjówką. Dla dorosłych poradniki podają umiarkowaną wilgotność, około 40–60%. Mokro i zimno naraz to prosta droga do zapalenia płuc.
+Texas na zdjęciach jest jeszcze młodym żółwiem, więc to dla Texas ważny punkt: młode rosną gładziej w wilgotnym powietrzu (około 55–60%) i z wilgotną kryjówką. Dla dorosłych poradniki podają umiarkowaną wilgotność, około 40–60%. Mokro i zimno naraz to prosta droga do zapalenia płuc.
 
 ## Miejsce
 
 Największe, jakie możesz dać. Latem słoneczny wybieg z cieniem, płotem bez prześwitów i zabezpieczeniem przed psem. Psy należą do najczęstszych sprawców urazów pancerza. Jak to zbudować, pokazuje moduł [Terrarium i woliera](../terrarium/README.md).
 
-<zdjecie data-id="teksas-hibiskus">
+<zdjecie data-id="texas-hibiskus">
 
 </zdjecie>
 
 <zadanie data-czas="15 min">
 
-Zmierz cztery punkty: pod lampą, w chłodnym końcu, w kryjówce i w nocy. Wpisz je do dziennika w zakładce Teksas.
+Zmierz cztery punkty: pod lampą, w chłodnym końcu, w kryjówce i w nocy. Wpisz je do dziennika w zakładce Texas.
 
 </zadanie>
 

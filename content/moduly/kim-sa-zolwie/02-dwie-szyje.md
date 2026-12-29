@@ -4,7 +4,7 @@
 
 ## Skrytoszyjne
 
-U żółwi **skrytoszyjnych** (*Cryptodira*) szyja składa się w pionową literę S i głowa cofa się prosto do środka. Należą tu żółwie lądowe, morskie, żółw błotny i większość znanych gatunków. Teksas także.
+U żółwi **skrytoszyjnych** (*Cryptodira*) szyja składa się w pionową literę S i głowa cofa się prosto do środka. Należą tu żółwie lądowe, morskie, żółw błotny i większość znanych gatunków. Texas także.
 
 ## Bokoszyjne
 

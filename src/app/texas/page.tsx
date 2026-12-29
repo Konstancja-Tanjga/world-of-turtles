@@ -1,24 +1,24 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { NaglowekStrony } from '@/components/NaglowekStrony';
-import { TeksasView } from '@/components/TeksasView';
+import { TexasView } from '@/components/TexasView';
 import { Zdjecie } from '@/components/Zdjecie';
 import { zdjecie } from '@/lib/content';
 
-export const metadata: Metadata = { title: 'Teksas', description: 'Żółw lamparci Teksas: zdjęcia, filmy i dziennik opieki.' };
+export const metadata: Metadata = { title: 'Texas', description: 'Żółw lamparci Texas: zdjęcia, filmy i dziennik opieki.' };
 
 const FILMY = [
-  { id: 'teksas-lisc', podpis: 'Liść podany z ręki' },
-  { id: 'teksas-zielenina', podpis: 'Zielenina pod konarem' },
+  { id: 'texas-lisc', podpis: 'Liść podany z ręki' },
+  { id: 'texas-zielenina', podpis: 'Zielenina pod konarem' },
 ];
 
-export default function TeksasPage() {
+export default function TexasPage() {
   return (
     <div className="page">
-      <NaglowekStrony tytul="Teksas" lead="Młody żółw lamparci. Poniżej są zdjęcia, dwa filmy i dziennik, który pomaga zauważyć zmianę, zanim zrobi się z niej kłopot." />
-      <div className="teksas__galeria">
-        <Zdjecie z={zdjecie('teksas-hibiskus')} pierwsze sizes="(min-width: 48rem) 18rem, 50vw" />
-        <Zdjecie z={zdjecie('teksas-gora')} sizes="(min-width: 48rem) 18rem, 50vw" />
+      <NaglowekStrony tytul="Texas" lead="Młody żółw lamparci. Poniżej są zdjęcia, dwa filmy i dziennik, który pomaga zauważyć zmianę, zanim zrobi się z niej kłopot." />
+      <div className="texas__galeria">
+        <Zdjecie z={zdjecie('texas-hibiskus')} pierwsze sizes="(min-width: 48rem) 18rem, 50vw" />
+        <Zdjecie z={zdjecie('texas-gora')} sizes="(min-width: 48rem) 18rem, 50vw" />
         {FILMY.map((f) => (
           <figure key={f.id} className="zdjecie" data-film="">
             <video src={`/filmy/${f.id}.mp4`} poster={`/filmy/${f.id}.webp`} controls muted playsInline preload="none" aria-label={`${f.podpis}, film bez dźwięku`} />
@@ -26,7 +26,7 @@ export default function TeksasPage() {
           </figure>
         ))}
       </div>
-      <TeksasView />
+      <TexasView />
       <aside className="zadanie" aria-label="Kiedy do lekarza">
         <p className="zadanie__etykieta">Jedź do lekarza od razu</p>
         <p className="zadanie__tresc">

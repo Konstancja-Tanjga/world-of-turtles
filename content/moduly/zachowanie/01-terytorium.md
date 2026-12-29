@@ -19,7 +19,7 @@ Najwięcej chodziły wiosną. Rewiry w różnych badaniach miały od **13,5 hekt
 
 <margines>
 
-Teksas też jest zaprojektowany na setki metrów dziennie. Wybieg jest ważniejszy niż piękne terrarium.
+Texas też jest zaprojektowany na setki metrów dziennie. Wybieg jest ważniejszy niż piękne terrarium.
 
 </margines>
 
