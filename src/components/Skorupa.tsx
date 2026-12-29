@@ -14,7 +14,7 @@ const TRAWA = [[20, -40], [70, -66], [-36, 30], [548, -56], [606, -8], [640, 60]
   .map(([x, y]) => `M${x} ${y}q-4 -16 -14 -24M${x} ${y}q0 -18 2 -32M${x} ${y}q5 -14 16 -20`)
   .join('');
 
-/** One scute: the pattern of Teksas's shell, a shadow of itself until earned. */
+/** One scute: the pattern of Texas's shell, a shadow of itself until earned. */
 function Rysunek({ t, i, duza }: { t: Tarczka; i: number; duza: boolean }) {
   return (
     <>
@@ -30,7 +30,7 @@ function Rysunek({ t, i, duza }: { t: Tarczka; i: number; duza: boolean }) {
  * The map of the course: a shell seen from above. Its 13 large scutes are the
  * modules, its 24 marginals the species, and the ground it stands on is the
  * module about the terrarium. Finished modules and known species
- * take the pattern of Teksas's own shell. The page also lists the modules as
+ * take the pattern of Texas's own shell. The page also lists the modules as
  * plain links, so the drawing is never the only way in.
  */
 export function Skorupa({ moduly, gatunki }: { moduly: ModulMapy[]; gatunki: GatunekMapy[] }) {

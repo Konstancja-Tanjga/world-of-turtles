@@ -34,7 +34,7 @@ Najpierw sprawdź temperaturę. Zbyt zimny żółw nie je i nie trawi. Jeśli po
 
 ## Czego nie robić
 
-Nie podawaj ludzkich leków ani antybiotyku „po znajomym żółwiu”. Uwaga na **iwermektynę**: ten popularny lek na pasożyty jest dla żółwi trujący. Znajdź lekarza od gadów, zanim będzie potrzebny, i zapisz numer w zakładce Teksas.
+Nie podawaj ludzkich leków ani antybiotyku „po znajomym żółwiu”. Uwaga na **iwermektynę**: ten popularny lek na pasożyty jest dla żółwi trujący. Znajdź lekarza od gadów, zanim będzie potrzebny, i zapisz numer w zakładce Texas.
 
 <zrodla data-id="vca merck">
 

@@ -42,7 +42,7 @@ Siatka między lampą a żółwiem zabiera od 25 do 45% UVB, zależnie od oczek.
 
 <zadanie data-czas="20 min">
 
-Narysuj terrarium Teksas z góry. Zaznacz ciepły koniec, chłodny koniec, obie kryjówki i wodę. Czego brakuje?
+Narysuj terrarium Texas z góry. Zaznacz ciepły koniec, chłodny koniec, obie kryjówki i wodę. Czego brakuje?
 
 </zadanie>
 

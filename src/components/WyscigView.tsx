@@ -18,7 +18,7 @@ const teraz = () => performance.now();
 
 type Etap = { nazwa: 'start' } | { nazwa: 'bieg' } | { nazwa: 'meta'; wygrana: boolean; sekundy: number; rekord: boolean };
 
-/** Teksas from above, small, drawn in the shell's colours. */
+/** Texas from above, small, drawn in the shell's colours. */
 function Zolwik() {
   return (
     <svg viewBox="0 0 60 40" aria-hidden="true">
@@ -51,7 +51,7 @@ function Kwiat() {
 }
 
 /**
- * The race. Teksas walks at an even pace; the player moves only by right
+ * The race. Texas walks at an even pace; the player moves only by right
  * answers. A code in the address makes the same course for a friend.
  */
 export function WyscigView({ pytania, gatunki, zdjecia, kodStart, poziomStart }: { pytania: PytanieQuizu[]; gatunki: GatunekWyscigu[]; zdjecia: Zdjecie[]; kodStart: string | null; poziomStart: Poziom | null }) {
@@ -142,13 +142,13 @@ export function WyscigView({ pytania, gatunki, zdjecia, kodStart, poziomStart }:
   };
 
   const tor = (
-    <div className="tor" ref={torRef} role="img" aria-label={`Ty: ${krok} z ${DO_METY} kroków. Teksas: ${Math.min(100, Math.round((minelo / sekundy) * 100))} procent drogi.`}>
+    <div className="tor" ref={torRef} role="img" aria-label={`Ty: ${krok} z ${DO_METY} kroków. Texas: ${Math.min(100, Math.round((minelo / sekundy) * 100))} procent drogi.`}>
       <div className="tor__linia">
         <span className="tor__kto">Ty</span>
         <span className="tor__pas"><span className="tor__gracz" style={{ left: `${(krok / DO_METY) * 100}%` }} /></span>
       </div>
       <div className="tor__linia">
-        <span className="tor__kto">Teksas</span>
+        <span className="tor__kto">Texas</span>
         <span className="tor__pas"><span className="tor__zolw" style={{ left: `${Math.min(100, (minelo / sekundy) * 100)}%` }}><Zolwik /></span></span>
       </div>
       <span className="tor__meta"><Kwiat /></span>
@@ -159,7 +159,7 @@ export function WyscigView({ pytania, gatunki, zdjecia, kodStart, poziomStart }:
     return (
       <div className="wyscig">
         {kodStart && <p className="wyscig__wyzwanie">Ktoś rzuca Ci wyzwanie. Dostaniesz te same pytania w tej samej kolejności.</p>}
-        <SegmentedControl legend="Tempo Teksas" showLegend options={POZIOMY.map((p) => ({ value: p.id, label: `${p.nazwa}, ${czas(p.sekundy)}` }))} value={poziom} onChange={(v) => setPoziom(v as Poziom)} />
+        <SegmentedControl legend="Tempo Texas" showLegend options={POZIOMY.map((p) => ({ value: p.id, label: `${p.nazwa}, ${czas(p.sekundy)}` }))} value={poziom} onChange={(v) => setPoziom(v as Poziom)} />
         <Input
           label="Kod wyzwania"
           description="Zostaw puste, a wylosuję nową trasę."
@@ -177,7 +177,7 @@ export function WyscigView({ pytania, gatunki, zdjecia, kodStart, poziomStart }:
   }
 
   if (etap.nazwa === 'meta') {
-    const wynik = etap.wygrana ? `Wyprzedzam żółwia Teksas: ${czas(etap.sekundy)}, tempo ${nazwa}.` : `Żółw Teksas jest szybszy. Mam ${krok} z ${DO_METY}, tempo ${nazwa}.`;
+    const wynik = etap.wygrana ? `Wyprzedzam żółwia Texas: ${czas(etap.sekundy)}, tempo ${nazwa}.` : `Żółw Texas jest szybszy. Mam ${krok} z ${DO_METY}, tempo ${nazwa}.`;
     const podziel = async () => {
       const tekst = `${wynik} Ta sama trasa: ${window.location.origin}/wyscig?kod=${kod}&poziom=${poziom}`;
       try {
@@ -191,7 +191,7 @@ export function WyscigView({ pytania, gatunki, zdjecia, kodStart, poziomStart }:
       <div className="wyscig">
         {tor}
         <h2 tabIndex={-1} ref={wynikRef} className="sekcja__tytul">
-          {etap.wygrana ? `Hibiskus jest Twój: ${czas(etap.sekundy)}` : 'Teksas już je hibiskusa'}
+          {etap.wygrana ? `Hibiskus jest Twój: ${czas(etap.sekundy)}` : 'Texas już je hibiskusa'}
         </h2>
         <p>
           {etap.wygrana ? (etap.rekord ? 'To Twój najlepszy czas w tym tempie.' : `Rekord: ${czas((najlepsze?.[poziom] ?? 0) / 10)}.`) : `Brakło ${DO_METY - krok} dobrych odpowiedzi. Spróbuj wolniejszego tempa albo wróć do lekcji.`}

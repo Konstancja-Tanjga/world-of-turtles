@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 const CWICZENIA = [
   { href: '/model', tytul: 'Model 3D', opis: 'Rozbierz żółwia na tarczki, płyty, kości i narządy.' },
-  { href: '/wyscig', tytul: 'Wyścig', opis: 'Dziesięć dobrych odpowiedzi, zanim Teksas dojdzie do hibiskusa.' },
+  { href: '/wyscig', tytul: 'Wyścig', opis: 'Dziesięć dobrych odpowiedzi, zanim Texas dojdzie do hibiskusa.' },
   { href: '/fiszki', tytul: 'Fiszki', opis: 'Gatunki i kości wracają wtedy, gdy zaczynasz zapominać.' },
 ];
 
@@ -46,15 +46,15 @@ export default function Home() {
 
       <div className="page">
         <section className="patron" aria-labelledby="patron">
-          <Image src="/zdjecia/teksas-gora.webp" alt="Teksas, młody żółw lamparci, wśród liści i kwiatu hibiskusa" width={720} height={1280} sizes="(min-width: 48rem) 24rem, 100vw" />
+          <Image src="/zdjecia/texas-gora.webp" alt="Texas, młody żółw lamparci, wśród liści i kwiatu hibiskusa" width={720} height={1280} sizes="(min-width: 48rem) 24rem, 100vw" />
           <div>
-            <h2 id="patron" className="sekcja__tytul">To jest Teksas</h2>
+            <h2 id="patron" className="sekcja__tytul">To jest Texas</h2>
             <p>
               Żółw lamparci, <i lang="la">Stigmochelys pardalis</i>. Wzór na mapie powyżej jest przerysowany z tego
-              pancerza. Teksas prowadzi przez część o opiece, a w wyścigu jest przeciwnikiem.
+              pancerza. Texas prowadzi przez część o opiece, a w wyścigu jest przeciwnikiem.
             </p>
             <p>
-              <Link href="/teksas">Zobacz filmy i dziennik Teksas</Link>
+              <Link href="/texas">Zobacz filmy i dziennik Texas</Link>
             </p>
           </div>
         </section>

@@ -9,7 +9,7 @@ export const LINKI: LinkNawigacji[] = [
   { href: '/model', etykieta: 'Model 3D', aktywny: pod('/model') },
   { href: '/fiszki', etykieta: 'Fiszki', aktywny: pod('/fiszki') },
   { href: '/wyscig', etykieta: 'Wyścig', aktywny: pod('/wyscig') },
-  { href: '/teksas', etykieta: 'Teksas', aktywny: pod('/teksas') },
+  { href: '/texas', etykieta: 'Texas', aktywny: pod('/texas') },
   { href: '/biblioteka', etykieta: 'Biblioteka', aktywny: pod('/biblioteka') },
 ];
 

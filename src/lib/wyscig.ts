@@ -1,8 +1,8 @@
 import type { PytanieQuizu } from './types';
 
 /**
- * The race against Teksas, the author's tortoise: pure rules, tested in
- * wyscig.test.ts. Teksas walks to the hibiscus at an even pace. Every right
+ * The race against Texas, the author's tortoise: pure rules, tested in
+ * wyscig.test.ts. Texas walks to the hibiscus at an even pace. Every right
  * answer carries the player one tenth of the way; a wrong one costs a pause.
  * A challenge code picks the questions and their order, so two people with
  * the same code race over the same course without any server.

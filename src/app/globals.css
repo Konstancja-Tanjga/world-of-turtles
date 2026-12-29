@@ -1870,54 +1870,54 @@ li {
   background: var(--in-akcent-miekki);
 }
 
-/* ---------- Teksas ---------- */
-.teksas__galeria {
+/* ---------- Texas ---------- */
+.texas__galeria {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--bh-gap-loose);
 }
-.teksas__galeria .zdjecie {
+.texas__galeria .zdjecie {
   margin: 0;
 }
-.teksas__galeria img,
-.teksas__galeria video {
+.texas__galeria img,
+.texas__galeria video {
   aspect-ratio: 9 / 16;
   object-fit: cover;
 }
 @media (max-width: 760px) {
-  .teksas__galeria {
+  .texas__galeria {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-.teksas__sekcja {
+.texas__sekcja {
   display: grid;
   gap: var(--bh-gap-loose);
 }
-.teksas__sekcja > * {
+.texas__sekcja > * {
   min-width: 0;
 }
-.teksas__sekcja p,
-.teksas__sekcja .sekcja__tytul {
+.texas__sekcja p,
+.texas__sekcja .sekcja__tytul {
   margin-bottom: 0;
 }
-.teksas__zadania,
-.teksas__profil {
+.texas__zadania,
+.texas__profil {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
   gap: var(--bh-gap-loose);
 }
-.teksas__formularz {
+.texas__formularz {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
   gap: var(--bh-gap-normal);
   align-items: end;
 }
-.teksas__tabela {
+.texas__tabela {
   width: 100%;
   border-collapse: collapse;
 }
-.teksas__tabela th,
-.teksas__tabela td {
+.texas__tabela th,
+.texas__tabela td {
   padding: var(--bh-gap-snug) var(--bh-gap-normal) var(--bh-gap-snug) 0;
   border-bottom: 1px solid var(--in-linia);
   text-align: left;

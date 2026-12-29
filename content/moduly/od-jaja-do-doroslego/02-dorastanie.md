@@ -22,7 +22,7 @@ Jeśli z jednego gniazda przeżyje jedno zwierzę, populacja daje sobie radę. J
 
 ## Ile żyje żółw lamparci
 
-W dobrych warunkach 80–100 lat jest możliwe. Teksas może przeżyć nas wszystkich, więc warto spisać, kto zajmie się nim później. W zakładce [Teksas](/teksas) jest na to miejsce.
+W dobrych warunkach 80–100 lat jest możliwe. Texas może przeżyć nas wszystkich, więc warto spisać, kto zajmie się nim później. W zakładce [Texas](/texas) jest na to miejsce.
 
 <zrodla data-id="lafeber wiki-zielony">
 

@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(ADRES),
   title: { default: NAZWA, template: `%s, ${NAZWA}` },
   // At most 160 characters, which is what a link preview shows.
-  description: `Kurs o żółwiach: historia, budowa w 3D, gatunki świata, opieka i ochrona. Pomysł i zdjęcia Teksas: ${AUTORKA}; treść, modele i kod z Claude.`,
+  description: `Kurs o żółwiach: historia, budowa w 3D, gatunki świata, opieka i ochrona. Pomysł i zdjęcia Texas: ${AUTORKA}; treść, modele i kod z Claude.`,
   authors: [{ name: AUTORKA }],
   creator: AUTORKA,
   // A page's preview takes its own title and description; the card (opengraph-image.tsx) is shared by all.

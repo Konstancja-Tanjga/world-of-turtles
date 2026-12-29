@@ -26,6 +26,7 @@ export function isKarta(v: unknown): v is Karta {
   );
 }
 
+// The key keeps the old spelling of the name: renaming it would lose the diaries already saved.
 const magazyn = utworzMagazyn<Karta>('wot:teksas:v1', isKarta);
 
 export function useKarta() {

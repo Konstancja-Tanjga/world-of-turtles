@@ -24,7 +24,7 @@ Kwas moczowy żółwi lądowych jest białą papką, więc wydalanie zużywa ma�
 
 <zadanie data-czas="5 min">
 
-Policz oddechy odpoczywającego żółwia przez pięć minut, nie dotykając go. Zapisz wynik w profilu Teksas. Gdy znasz normę swojego zwierzęcia, szybciej zauważysz zmianę.
+Policz oddechy odpoczywającego żółwia przez pięć minut, nie dotykając go. Zapisz wynik w profilu Texas. Gdy znasz normę swojego zwierzęcia, szybciej zauważysz zmianę.
 
 </zadanie>
 

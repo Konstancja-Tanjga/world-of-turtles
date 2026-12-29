@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/model',
     '/fiszki',
     '/wyscig',
-    '/teksas',
+    '/texas',
     '/biblioteka',
     '/o-projekcie',
     ...moduly.flatMap((m) => [`/moduly/${m.slug}`, ...m.lekcje.map((l) => `/moduly/${m.slug}/${l.slug}`)]),

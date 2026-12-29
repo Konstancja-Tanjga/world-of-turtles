@@ -6,7 +6,7 @@
 
 W siatkówce żółwia czerwonolicego opisano siedem rodzajów czopków, licząc z ich barwnymi kropelkami oleju. My mamy trzy rodzaje. Żółwie widzą też część ultrafioletu. Wiele lądowych gatunków chętnie podchodzi do czerwonego i żółtego.
 
-<zdjecie data-id="teksas-hibiskus">
+<zdjecie data-id="texas-hibiskus">
 
 </zdjecie>
 

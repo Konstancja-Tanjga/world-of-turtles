@@ -26,7 +26,7 @@ Rano wychodzi na słońce i wystawia nogi oraz szyję. Rozgrzany idzie jeść. W
 
 <zadanie data-czas="jeden dzień">
 
-Zapisz co godzinę, co robi Teksas: wygrzewa się, je, chodzi, śpi, jest w kryjówce. Po jednym dniu zobaczysz jego własny plan.
+Zapisz co godzinę, co robi Texas: wygrzewa się, je, chodzi, śpi, jest w kryjówce. Po jednym dniu zobaczysz jego własny plan.
 
 </zadanie>
 

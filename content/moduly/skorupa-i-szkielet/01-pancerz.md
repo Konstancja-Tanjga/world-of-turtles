@@ -26,13 +26,13 @@ Pod rogiem biegną nerwy i naczynia. Żółw czuje dotyk, ciepło i ból. Pękni
 
 Tarczka przyrasta na obwodzie, więc widać pierścienie. Ich liczba zależy jednak od pogody i jedzenia. W dobrym roku powstaje kilka, a u starych zwierząt ścierają się do gładka. To ślad wzrostu, a nie kalendarz.
 
-<zdjecie data-id="teksas-gora">
+<zdjecie data-id="texas-gora">
 
 </zdjecie>
 
 <zadanie data-czas="10 min">
 
-Na zdjęciu Teksas policz tarczki kręgowe i żebrowe. Potem znajdź na jednej tarczce pole, od którego zaczęła rosnąć. To najstarszy kawałek pancerza.
+Na zdjęciu Texas policz tarczki kręgowe i żebrowe. Potem znajdź na jednej tarczce pole, od którego zaczęła rosnąć. To najstarszy kawałek pancerza.
 
 </zadanie>
 

@@ -39,7 +39,7 @@ export default async function LekcjaPage({ params }: PageProps<'/moduly/[slug]/[
     ? { etykieta: 'Następna lekcja', tytul: nastepna.tytul, href: `/moduly/${slug}/${nastepna.slug}`, akcja: `Zacznij lekcję ${index + 2}` }
     : nastepnyModul
       ? { etykieta: 'Następny moduł', tytul: `${nastepnyModul.id} ${nastepnyModul.tytul}`, href: `/moduly/${nastepnyModul.slug}`, akcja: `Zacznij moduł ${nastepnyModul.id}` }
-      : { etykieta: 'Koniec kursu', tytul: 'Wyścig z żółwiem Teksas', href: '/wyscig', akcja: 'Sprawdź, ile pamiętasz' };
+      : { etykieta: 'Koniec kursu', tytul: 'Wyścig z żółwiem Texas', href: '/wyscig', akcja: 'Sprawdź, ile pamiętasz' };
 
   return (
     <div className="page lekcja">

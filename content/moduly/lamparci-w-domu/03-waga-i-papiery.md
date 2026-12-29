@@ -9,7 +9,7 @@
 - **Raz w miesiącu:** waga i długość pancerza w linii prostej.
 - **Raz w roku:** wizyta kontrolna u lekarza od gadów i badanie kału.
 
-Do zapisków służy zakładka [Teksas](/teksas). Nagły spadek wagi to powód, żeby zadzwonić do lekarza, nawet jeśli żółw je.
+Do zapisków służy zakładka [Texas](/texas). Nagły spadek wagi to powód, żeby zadzwonić do lekarza, nawet jeśli żółw je.
 
 ## Mycie rąk
 
